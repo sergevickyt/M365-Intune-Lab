@@ -24,5 +24,27 @@ See /captures, organized by day:
 - captures/01-foundation/ - Day 1
 - captures/02-enrollment/ - Day 2
 
+### Day 2 — Device enrollment
+
+**Windows device enrolled in Intune**
+
+![Windows device enrolled](captures/02-enrollment/01-windows-device-enrolled.png)
+
+**Entra join + management verified (dsregcmd)**
+
+![dsregcmd AzureAdJoined](captures/02-enrollment/02-dsregcmd-azureadjoined.png)
+
+**MDM session success (Event Viewer, Event ID 209)**
+
+![MDM session success](captures/02-enrollment/03-mdm-session-success.png)
+
+**Managed Google Play connected**
+
+![Managed Google Play connected](captures/02-enrollment/04-managed-google-play-connected.png)
+
+**Least privilege — Helpdesk Admin cannot manage MFA**
+
+![Least privilege MFA blocked](captures/02-enrollment/05-least-privilege-mfa-blocked.png)
+
 ## Skills demonstrated
 Microsoft Intune, Microsoft Entra ID, RBAC & least privilege, device enrollment (Windows + Android), MDM troubleshooting, Microsoft 365 licensing
